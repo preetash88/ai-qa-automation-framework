@@ -1,0 +1,15 @@
+#Testing core
+pytest
+pytest-asyncio
+pytest-playwright
+playwright
+
+#AI and LLM Core(Gemini)
+langchain
+langfuse
+langchain-google-genai
+google-generativeai
+langgraph
+
+#Utilities
+python-dotenv

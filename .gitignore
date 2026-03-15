@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python Caches
+__pycache__/
+.pytest_cache/
+venv/
+
+# IDE & Framework Caches
+.idea/
+.deepeval/
+
+# Test Artifacts
+*.png
