@@ -10,6 +10,8 @@ langfuse
 langchain-google-genai
 google-generativeai
 langgraph
+ragas
+datasets
 
 #Utilities
 python-dotenv
